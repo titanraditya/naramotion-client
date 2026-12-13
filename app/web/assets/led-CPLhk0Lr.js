@@ -1,0 +1,1 @@
+var e=[],t=e=>void fetch(`/api/led?status=${e}`,{method:`POST`}).catch(()=>{});function n(n){e.forEach(e=>clearTimeout(e)),e=[],t(n),n===`siap`||n===`rekam`?e.push(window.setInterval(()=>t(n),1e3)):e.push(window.setTimeout(()=>t(n),150),window.setTimeout(()=>t(n),400))}export{n as t};

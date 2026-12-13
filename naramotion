@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Nara Motion: launcher Linux. Pemakaian: ./naramotion start | stop | status | help
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+NODE="node"
+[ -x "$ROOT/runtime/node/bin/node" ] && NODE="$ROOT/runtime/node/bin/node"
+if ! command -v "$NODE" >/dev/null 2>&1; then
+  echo "Node.js belum terpasang. Butuh Node.js 20 atau lebih baru (lihat README.md bagian Persiapan)." >&2
+  exit 1
+fi
+export NM_ROOT="$ROOT"
+exec "$NODE" "$ROOT/app/launcher.mjs" "$@"

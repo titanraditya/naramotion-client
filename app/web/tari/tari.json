@@ -1,0 +1,89 @@
+{
+  "_catatan": "Isi stan mode Jelajah (/jelajah). Edit teks di sini lalu jalankan `npm run web:build`. Teks awal ditulis ringkas sebagai draf dan PERLU DIVERIFIKASI tim (narasumber/pustaka) sebelum dipakai di paper. `rekaman` = nama file rekaman gerak (tanpa .json) untuk penari peraga; kosongkan bila belum ada. `penari` = perempuan | laki-laki.",
+  "tari": [
+    {
+      "id": "gambyong",
+      "nama": "Tari Gambyong",
+      "daerah": "Surakarta, Jawa Tengah",
+      "penari": "perempuan",
+      "rekaman": "",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari putri yang luwes dan gemulai. Kini sering dipentaskan sebagai tari penyambutan tamu dalam acara resmi maupun hajatan." },
+        { "judul": "Sejarah", "isi": "Berakar dari tari tlèdhèk, tari rakyat yang dibawakan penari perempuan. Di lingkungan Pura Mangkunegaran, Surakarta, tari ini ditata ulang menjadi bentuk yang lebih halus, salah satunya Gambyong Pareanom." },
+        { "judul": "Makna", "isi": "Gerak tangan, kepala, dan pinggul yang lembut menggambarkan keanggunan, keramahan, dan keceriaan perempuan Jawa." },
+        { "judul": "Busana", "isi": "Kemben, kain jarik bermotif batik, sampur (selendang) di pinggang, dan sanggul dengan hiasan bunga." },
+        { "judul": "Iringan", "isi": "Gamelan Jawa. Kendang ciblon memimpin irama dan menandai pergantian gerak penari." }
+      ]
+    },
+    {
+      "id": "srimpi",
+      "nama": "Tari Srimpi",
+      "daerah": "Keraton Yogyakarta & Surakarta",
+      "penari": "perempuan",
+      "rekaman": "",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari putri klasik keraton yang dibawakan empat penari. Geraknya lambat, halus, dan penuh tata krama." },
+        { "judul": "Sejarah", "isi": "Berkembang di lingkungan keraton Mataram, lalu diwariskan ke Kasultanan Yogyakarta dan Kasunanan Surakarta. Ada banyak ragam Srimpi yang dinamai menurut gendingnya, misalnya Srimpi Sangupati." },
+        { "judul": "Makna", "isi": "Empat penari sering dimaknai sebagai empat unsur alam (air, api, angin, tanah) atau empat arah mata angin. Gerak yang tenang melambangkan keseimbangan dan pengendalian diri." },
+        { "judul": "Busana", "isi": "Kain jarik dengan ujung menjuntai (samparan), kemben atau baju, sampur, serta hiasan kepala." },
+        { "judul": "Iringan", "isi": "Gamelan Jawa dengan tempo lambat, mengikuti gending yang menjadi nama ragam tarinya." }
+      ]
+    },
+    {
+      "id": "bedhaya",
+      "nama": "Tari Bedhaya Ketawang",
+      "daerah": "Keraton Surakarta, Jawa Tengah",
+      "penari": "perempuan",
+      "rekaman": "",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari sakral keraton yang dibawakan sembilan penari putri. Geraknya sangat lambat dan khidmat." },
+        { "judul": "Sejarah", "isi": "Dipentaskan di Keraton Kasunanan Surakarta pada upacara peringatan kenaikan takhta raja (Tingalan Jumenengan). Dalam tradisi keraton, tari ini dikaitkan dengan kisah Sultan Agung dan Kanjeng Ratu Kidul." },
+        { "judul": "Makna", "isi": "Sembilan penari sering dimaknai sebagai sembilan lubang dalam tubuh manusia (babahan hawa sanga), lambang pengendalian hawa nafsu." },
+        { "judul": "Busana", "isi": "Dodot ageng (kain panjang yang dililitkan), sanggul besar gelung bokor, dan perhiasan keraton." },
+        { "judul": "Iringan", "isi": "Gamelan dengan gending Ketawang Gedhe, disertai tembang." }
+      ]
+    },
+    {
+      "id": "topeng-cirebon",
+      "nama": "Tari Topeng Cirebon",
+      "daerah": "Cirebon, Jawa Barat",
+      "penari": "perempuan",
+      "rekaman": "",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari bertopeng dari pesisir Cirebon. Satu penari dapat memerankan beberapa watak dengan berganti topeng." },
+        { "judul": "Sejarah", "isi": "Diwariskan turun-temurun dalam keluarga dalang topeng di Cirebon dan sekitarnya. Gaya yang dikenal antara lain Losari, Slangit, dan Palimanan." },
+        { "judul": "Makna", "isi": "Lima topeng utama (Panca Wanda): Panji, Samba atau Pamindo, Rumyang, Tumenggung, dan Klana. Urutannya sering dimaknai sebagai perjalanan watak manusia, dari yang suci hingga yang penuh angkara." },
+        { "judul": "Busana", "isi": "Topeng kayu yang digigit atau diikat, sobra (penutup kepala), baju, celana sebatas betis, kain, dan selendang." },
+        { "judul": "Iringan", "isi": "Gamelan khas Cirebon yang dipimpin kendang." }
+      ]
+    },
+    {
+      "id": "jaipong",
+      "nama": "Tari Jaipong",
+      "daerah": "Jawa Barat (Sunda)",
+      "penari": "perempuan",
+      "rekaman": "",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari pergaulan Sunda yang energik dan dinamis. Populer luas sejak tahun 1980-an." },
+        { "judul": "Sejarah", "isi": "Diciptakan oleh Gugum Gumbira pada tahun 1970-an dengan menggali unsur ketuk tilu, pencak silat, dan seni rakyat Sunda lainnya." },
+        { "judul": "Makna", "isi": "Menggambarkan keceriaan, keluwesan, dan semangat. Perpaduan gerak lembut dan hentakan tegas menjadi cirinya." },
+        { "judul": "Busana", "isi": "Kebaya atau baju kutung, sinjang (kain) yang memudahkan gerak, dan selendang." },
+        { "judul": "Iringan", "isi": "Kendang Sunda yang dominan, rebab, gong, ketuk, dan kecrek, disertai sinden." }
+      ]
+    },
+    {
+      "id": "remo",
+      "nama": "Tari Remo",
+      "daerah": "Jawa Timur",
+      "penari": "laki-laki",
+      "rekaman": "",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari pembuka yang gagah dan tegas. Cirinya bunyi gelang lonceng di pergelangan kaki yang mengikuti hentakan kaki." },
+        { "judul": "Sejarah", "isi": "Berasal dari Jombang dan berkembang di Surabaya serta daerah lain di Jawa Timur. Awalnya menjadi tari pembuka pertunjukan ludruk." },
+        { "judul": "Makna", "isi": "Menggambarkan keberanian dan semangat seorang pangeran atau pemuda." },
+        { "judul": "Busana", "isi": "Gaya Surabayan: ikat kepala, baju lengan panjang, celana sebatas lutut, kain batik, selendang di bahu, dan gongseng (gelang kaki berlonceng)." },
+        { "judul": "Iringan", "isi": "Gamelan Jawa Timuran dengan irama jula-juli dan kendang yang tegas." }
+      ]
+    }
+  ]
+}

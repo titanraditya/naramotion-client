@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nara Motion · Debug</title>
+  <script type="module" crossorigin src="/assets/debug-Dkmfi0Qj.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BDhR8E8e.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-C1rwf_Kj.js">
+  <link rel="modulepreload" crossorigin href="/assets/daftar-tracker-BiDraVXD.js">
+  <link rel="stylesheet" crossorigin href="/assets/debug-pm2gHda8.css">
+</head>
+<body>
+  <header class="bar">
+    <span class="brand">Nara Motion</span>
+    <span class="title">Debug tracking</span>
+    <span id="state" class="pill">—</span>
+  </header>
+
+  <div class="layout">
+    <aside class="side">
+      <section class="card">
+        <h2>Koneksi</h2>
+        <dl class="kv">
+          <dt>Frekuensi</dt><dd id="hz">—</dd>
+          <dt>Interval rata-rata / maks</dt><dd id="interval">—</dd>
+          <dt>Latensi bolak-balik</dt><dd id="rtt">—</dd>
+          <dt>Usia data terakhir</dt><dd id="age">—</dd>
+          <dt>Ukuran frame</dt><dd id="bytes">—</dd>
+          <dt>Total frame / sambung ulang</dt><dd id="frames">—</dd>
+        </dl>
+        <label class="row">Minta
+          <select id="feedHz">
+            <option value="30">30 Hz</option>
+            <option value="60" selected>60 Hz</option>
+            <option value="90">90 Hz</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>Kalibrasi</h2>
+        <div class="btns">
+          <button data-reset="full">Reset penuh</button>
+          <button data-reset="yaw">Reset arah</button>
+          <button data-reset="mounting">Reset pemasangan</button>
+        </div>
+        <p id="resetMsg" class="muted">Reset penuh: berdiri tegak menghadap depan.</p>
+      </section>
+
+      <section class="card">
+        <h2>Tracker <span id="trkCount" class="muted"></span></h2>
+        <div class="table-wrap">
+          <table class="trk">
+            <thead>
+              <tr><th>Tracker</th><th>Bagian</th><th>Status</th><th>Baterai</th><th>Sinyal</th></tr>
+            </thead>
+            <tbody id="trackers"><tr><td colspan="5" class="muted">Belum ada data</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Tampilan</h2>
+        <label class="row"><input type="checkbox" id="optFollow" checked /> Kamera ikuti tubuh</label>
+        <label class="row"><input type="checkbox" id="optAxes" /> Tampilkan sumbu lokal tulang</label>
+        <label class="row"><input type="checkbox" id="optFingers" /> Tampilkan jari</label>
+        <p class="muted small">Biru = kiri, merah = kanan, emas = tengah. Seret untuk memutar, gulir untuk zoom.</p>
+      </section>
+    </aside>
+
+    <main class="view">
+      <canvas id="scene"></canvas>
+      <div id="overlay" class="overlay">Menunggu data tulang…</div>
+    </main>
+  </div>
+
+</body>
+</html>

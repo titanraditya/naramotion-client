@@ -1,0 +1,6 @@
+* text=auto
+*.cmd text eol=crlf
+naramotion text eol=lf
+*.jar binary
+*.glb binary
+*.png binary

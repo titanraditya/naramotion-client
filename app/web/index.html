@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nara Motion</title>
+  <script type="module" crossorigin src="/assets/main-DFf8wexU.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BDhR8E8e.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-C1rwf_Kj.js">
+  <link rel="modulepreload" crossorigin href="/assets/rekaman-B_HHqWkj.js">
+  <link rel="modulepreload" crossorigin href="/assets/pose-relay-BISyMq_X.js">
+  <link rel="modulepreload" crossorigin href="/assets/musik-DWca3dfG.js">
+  <link rel="modulepreload" crossorigin href="/assets/tari-S7vb7J7M.js">
+  <link rel="modulepreload" crossorigin href="/assets/led-CPLhk0Lr.js">
+  <link rel="stylesheet" crossorigin href="/assets/main-BvwqilJ8.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <main class="card">
+    <header class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Nara Motion</h1>
+        <p class="sub">Menari tari tradisional di dunia VR, dengan gerakan seluruh tubuh Anda.</p>
+        <p class="sub">Setelah masuk, Anda berdiri di aula dengan menu terbuka: pilih Menari Bebas, Game Tari, Rekam Gerakan, atau Jelajah Pameran.</p>
+      </div>
+    </header>
+    <hr class="ornamen" />
+
+    <section aria-labelledby="judulSiap">
+      <h2 id="judulSiap" class="kecil">Kesiapan</h2>
+      <ul class="siap">
+        <li id="conn" data-state="connecting">Menyambungkan ke tracker…</li>
+        <li id="cekPenari" data-state="connecting">Memuat penari…</li>
+        <li id="cekVR" data-state="connecting">Memeriksa dukungan VR…</li>
+      </ul>
+    </section>
+
+    <button id="enter" class="primary big" disabled>
+      <span class="ikon-vr" aria-hidden="true"></span> Masuk VR
+    </button>
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <section aria-labelledby="judulPenari">
+      <h2 id="judulPenari" class="kecil">Pilih penari</h2>
+      <div class="pilih-penari">
+        <button data-avatar="perempuan"><span class="sil sil-p" aria-hidden="true"></span><b>Perempuan</b></button>
+        <button data-avatar="laki-laki"><span class="sil sil-l" aria-hidden="true"></span><b>Laki-laki</b></button>
+      </div>
+    </section>
+
+    <section aria-labelledby="judulKontrol">
+      <h2 id="judulKontrol" class="kecil">Di dalam VR</h2>
+      <dl class="kontrol">
+        <dt><span class="tbl">B</span><span class="tbl">Y</span></dt><dd>Buka / tutup menu</dd>
+        <dt><span class="tbl lebar">Pelatuk</span></dt><dd>Pilih di menu · kalibrasi saat menari</dd>
+        <dt><span class="tbl">A</span><span class="tbl">X</span></dt><dd>Aksi cepat: hentikan tarian atau rekaman · main lagi</dd>
+        <dt><span class="tbl lebar">Grip</span></dt><dd>Cermin nyala / mati</dd>
+      </dl>
+    </section>
+
+    <details>
+      <summary>Cara kalibrasi</summary>
+      <ol class="langkah">
+        <li>Berdiri tegak menghadap depan.</li>
+        <li>Tangan lurus di samping badan, pandangan lurus ke depan.</li>
+        <li>Tahan sampai hitung mundur selesai (3 detik).</li>
+      </ol>
+      <p class="mut">Kalau avatar terasa miring atau tidak menghadap depan, ulangi kalibrasi. Operator juga bisa memicunya dari laptop.</p>
+    </details>
+
+    <details>
+      <summary>Pengaturan lanjutan</summary>
+      <div class="set">
+        <div class="row">
+          <span class="label">Mulai di</span>
+          <div class="seg">
+            <button data-mode="menari">Menari</button>
+            <button data-mode="jelajah">Jelajah Pameran</button>
+          </div>
+        </div>
+        <div class="row">
+          <span class="label" id="tariJudul">Tari</span>
+          <span id="bagian" class="seg"></span>
+        </div>
+        <button id="main" class="game">Menari bersama Guru</button>
+        <div class="row dua">
+          <button id="calib">Kalibrasi <kbd>K</kbd></button>
+          <button id="yaw">Reset arah</button>
+        </div>
+      </div>
+    </details>
+
+    <nav aria-label="Halaman operator">
+      <span>Untuk operator:</span>
+      <a href="/operator">Operator</a>
+      <a href="/spectator">Penonton</a>
+      <a href="/rekam">Rekam</a>
+      <a href="/debug">Debug</a>
+    </nav>
+  </main>
+
+</body>
+</html>

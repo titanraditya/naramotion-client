@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nara Motion</title>
+  <script type="module" crossorigin src="/assets/spectator-ClYT8WUO.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BDhR8E8e.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-C1rwf_Kj.js">
+  <link rel="modulepreload" crossorigin href="/assets/rekaman-B_HHqWkj.js">
+  <link rel="modulepreload" crossorigin href="/assets/musik-DWca3dfG.js">
+  <link rel="modulepreload" crossorigin href="/assets/pose-relay-BISyMq_X.js">
+  <link rel="modulepreload" crossorigin href="/assets/tari-S7vb7J7M.js">
+  <link rel="stylesheet" crossorigin href="/assets/spectator-1ZibtKJz.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div class="brand">Nara Motion</div>
+  <div id="conn" class="conn" hidden></div>
+  <div id="loading" class="loading">Memuat penari…</div>
+
+  <div id="klikMusik" class="klik-musik" hidden>Klik layar sekali untuk mengaktifkan musik</div>
+  <div id="skor" class="skor" hidden>
+    <div id="skorJudul" class="skor-judul"></div>
+    <div class="skor-baris"><span id="skorAngka" class="skor-angka">0</span><span id="skorLabel" class="skor-label"></span></div>
+    <div id="skorKet" class="skor-ket"></div>
+    <div class="skor-progres"><div id="skorBar"></div></div>
+  </div>
+
+  <div id="panel" class="panel" hidden>
+    <div class="group">
+      <span class="label">Kamera</span>
+      <button data-cam="depan">Depan <kbd>1</kbd></button>
+      <button data-cam="samping">Samping <kbd>2</kbd></button>
+      <button data-cam="serong">Serong <kbd>3</kbd></button>
+      <button data-cam="putar">Berputar <kbd>4</kbd></button>
+    </div>
+    <div class="group">
+      <span class="label">Penari</span>
+      <button data-avatar="perempuan">Perempuan</button>
+      <button data-avatar="laki-laki">Laki-laki</button>
+    </div>
+    <div class="group">
+      <button id="fullscreen">Layar penuh <kbd>F</kbd></button>
+    </div>
+  </div>
+
+</body>
+</html>

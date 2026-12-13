@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nara Motion — Operator</title>
+  <script type="module" crossorigin src="/assets/operator-DOO_Gcy8.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BDhR8E8e.js">
+  <link rel="modulepreload" crossorigin href="/assets/daftar-tracker-BiDraVXD.js">
+  <link rel="modulepreload" crossorigin href="/assets/pose-relay-BISyMq_X.js">
+  <link rel="modulepreload" crossorigin href="/assets/tari-S7vb7J7M.js">
+  <link rel="stylesheet" crossorigin href="/assets/operator-Ck3Nyipd.css">
+</head>
+<body>
+  <header class="atas">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <h1>Nara Motion <span>Operator</span></h1>
+    </div>
+    <div class="alamat">
+      <span class="alamat-label">Alamat untuk Quest</span>
+      <div class="alamat-isi">
+        <b id="urlQuest">…</b>
+        <button id="salinUrl" class="kecil" title="Salin alamat">Salin</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="alur" aria-labelledby="judulAlur">
+    <h2 id="judulAlur" class="kecil">Alur demo</h2>
+    <ol id="alur">
+      <li data-langkah="server"><i></i><span>Server tracking</span></li>
+      <li data-langkah="tracker"><i></i><span>Tracker terhubung</span></li>
+      <li data-langkah="quest"><i></i><span>Quest membuka aplikasi</span></li>
+      <li data-langkah="vr"><i></i><span>Pemain masuk VR</span></li>
+      <li data-langkah="kalibrasi"><i></i><span>Kalibrasi</span></li>
+    </ol>
+    <p id="alurHint" class="alur-hint" aria-live="polite"></p>
+  </section>
+
+  <main>
+    <div class="kolom">
+      <section class="kartu">
+        <h2>Kendali Quest <span id="questPill" class="pill bad">Belum tersambung</span></h2>
+        <p class="mut" id="questHint">Buka alamat di atas di Meta Quest Browser lalu tekan <b>Masuk VR</b>.
+          Pemain juga bisa memilih sendiri lewat menu (tombol B/Y).</p>
+
+        <div class="grup">
+          <span class="label">Kalibrasi</span>
+          <div class="aksi">
+            <button data-cmd="kalibrasi" class="utama besar">Kalibrasi <small>hitung mundur 3 detik</small></button>
+            <button data-cmd="reset-arah">Reset arah</button>
+          </div>
+        </div>
+
+        <div class="grup">
+          <span class="label">Game Tari</span>
+          <div id="daftarTari" class="daftar-tari"></div>
+          <div class="aksi">
+            <button data-cmd="hentikan" class="bahaya">Hentikan tarian / rekaman</button>
+          </div>
+        </div>
+
+        <div class="grup">
+          <span class="label">Kegiatan</span>
+          <div class="seg">
+            <button data-cmd="mode:menari">Menari bebas</button>
+            <button data-cmd="mode:jelajah">Jelajah Pameran</button>
+          </div>
+        </div>
+
+        <div class="grup dua">
+          <div>
+            <span class="label">Cermin</span>
+            <div class="seg">
+              <button data-cmd="cermin:1">Nyala</button>
+              <button data-cmd="cermin:0">Mati</button>
+            </div>
+          </div>
+          <div>
+            <span class="label">Penari</span>
+            <div class="seg">
+              <button data-cmd="avatar:perempuan">Perempuan</button>
+              <button data-cmd="avatar:laki-laki">Laki-laki</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="kartu">
+        <h2>Tracker <span id="sxPill" class="pill warn">Menghubungkan…</span> <span id="trkCount" class="mut"></span></h2>
+        <div class="tabel">
+          <table>
+            <thead><tr><th>Tracker</th><th>Bagian tubuh</th><th>Status</th><th>Baterai</th><th>Sinyal</th></tr></thead>
+            <tbody id="trackers"><tr><td colspan="5" class="mut">Menunggu data…</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <div class="kolom">
+      <section class="kartu skor-kartu">
+        <h2>Skor</h2>
+        <div id="skorKosong" class="kosong">Belum ada tarian bersama guru.<br /><small>Skor muncul di sini saat pemain menari.</small></div>
+        <div id="skorIsi" hidden>
+          <div id="skorJudul" class="mut"></div>
+          <div class="skor"><span id="skorAngka">0</span><span id="skorLabel"></span></div>
+          <div id="skorKet" class="mut"></div>
+        </div>
+      </section>
+
+      <section class="kartu">
+        <h2>Status Quest</h2>
+        <dl class="info">
+          <dt>Di dalam VR</dt><dd id="qVr">—</dd>
+          <dt>Kegiatan</dt><dd id="qMode">—</dd>
+          <dt>Kalibrasi</dt><dd id="qKal">—</dd>
+          <dt>Penari</dt><dd id="qAvatar">—</dd>
+          <dt>Frame rate</dt><dd id="qFps">—</dd>
+        </dl>
+      </section>
+
+      <section class="kartu">
+        <h2>Tampilan penonton</h2>
+        <p class="mut">Buka di jendela baru, pindahkan ke layar proyektor, lalu tekan <kbd>F</kbd> untuk layar penuh.</p>
+        <label class="cek"><input type="checkbox" id="musikSpek" />
+          <span>Putar musik dari speaker laptop<small>Matikan musik di Quest supaya tidak bergema.</small></span></label>
+        <button id="bukaSpek" class="utama">Buka tampilan penonton</button>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <span>Alat lain:</span>
+    <a href="/?vr=1">Pratinjau aplikasi VR</a>
+    <a href="/rekam">Rekam gerakan</a>
+    <a href="/debug">Debug tracking</a>
+    <a href="/status">Status host</a>
+  </footer>
+
+  <p id="cmdMsg" class="toast" role="status" aria-live="polite"></p>
+
+</body>
+</html>

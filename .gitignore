@@ -1,0 +1,14 @@
+# Dibuat saat berjalan
+logs/
+data/
+# Pengaturan tracker (dibuat server tracking; khusus set tracker masing-masing)
+slimevr/vrconfig.yml
+slimevr/config/*
+!slimevr/config/.gitkeep
+# Runtime portabel opsional (lihat README)
+runtime/
+# Rekaman gerak & musik: tidak dibagikan lewat repo (hak cipta / data gerak orang)
+rekaman/*
+!rekaman/BACA-SAYA.txt
+audio/*
+!audio/BACA-SAYA.txt

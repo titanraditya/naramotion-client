@@ -1,0 +1,16 @@
+{
+  "hotspotIp": "auto",
+  "httpPort": 8080,
+  "httpsPort": 8443,
+  "hotspot": {
+    "nyalakanOtomatis": false,
+    "ssid": "ISI-NAMA-WIFI-TRACKER",
+    "password": "ISI-PASSWORD-WIFI-TRACKER"
+  },
+  "staticDir": "app/web",
+  "publicDir": "app/public",
+  "audioDir": "audio",
+  "rekamanDir": "rekaman",
+  "certDir": "data/certs",
+  "slimevrJar": "slimevr/slimevr.jar"
+}
