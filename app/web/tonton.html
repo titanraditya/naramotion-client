@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nara Motion · Tonton Tari</title>
+  <script type="module" crossorigin src="/assets/tonton-B1kKD9lz.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BpYqflb0.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-DBvx8uBL.js">
+  <link rel="modulepreload" crossorigin href="/assets/rekaman-BV-yNMlt.js">
+  <link rel="modulepreload" crossorigin href="/assets/musik-Bjr-cyNH.js">
+  <link rel="modulepreload" crossorigin href="/assets/tari-Bo64qEXU.js">
+  <link rel="stylesheet" crossorigin href="/assets/tonton-C2KM2dsD.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="brand">Nara Motion</div>
+
+  <!-- Menu pilih tari -->
+  <main id="menu" class="menu">
+    <h1>Tonton Tari</h1>
+    <p class="sub">Pilih tarian untuk ditonton, lengkap dengan musik pengiringnya.</p>
+    <hr class="ornamen" />
+    <div id="daftar" class="daftar"></div>
+    <nav><a href="/">Kembali ke halaman utama</a></nav>
+  </main>
+
+  <div id="loading" class="loading" hidden>Memuat penari…</div>
+
+  <!-- Judul & kontrol saat menonton -->
+  <div id="judul" class="judul" hidden>
+    <div id="judulNama" class="judul-nama"></div>
+    <div id="judulDaerah" class="judul-daerah"></div>
+  </div>
+  <div id="kontrol" class="kontrol" hidden>
+    <button id="putar" title="Spasi">Jeda</button>
+    <button id="ulang">Ulangi</button>
+    <input id="geser" type="range" min="0" max="1000" value="0" aria-label="Posisi tarian" />
+    <span id="waktu" class="waktu">0:00 / 0:00</span>
+    <button id="kembali" title="Esc">Menu</button>
+  </div>
+  <div id="klikMusik" class="klik-musik" hidden>Klik layar sekali untuk mengaktifkan musik</div>
+
+</body>
+</html>

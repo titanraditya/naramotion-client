@@ -4,61 +4,109 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nara Motion</title>
-  <script type="module" crossorigin src="/assets/main-DFf8wexU.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BDhR8E8e.js">
-  <link rel="modulepreload" crossorigin href="/assets/three.module-C1rwf_Kj.js">
-  <link rel="modulepreload" crossorigin href="/assets/rekaman-B_HHqWkj.js">
-  <link rel="modulepreload" crossorigin href="/assets/pose-relay-BISyMq_X.js">
-  <link rel="modulepreload" crossorigin href="/assets/musik-DWca3dfG.js">
-  <link rel="modulepreload" crossorigin href="/assets/tari-S7vb7J7M.js">
+  <script type="module" crossorigin src="/assets/main-zkBrcVmr.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BpYqflb0.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-DBvx8uBL.js">
+  <link rel="modulepreload" crossorigin href="/assets/rekaman-BV-yNMlt.js">
+  <link rel="modulepreload" crossorigin href="/assets/pose-relay-FIV41DBx.js">
+  <link rel="modulepreload" crossorigin href="/assets/musik-Bjr-cyNH.js">
+  <link rel="modulepreload" crossorigin href="/assets/solarxr-client-oxI78udO.js">
+  <link rel="modulepreload" crossorigin href="/assets/tari-Bo64qEXU.js">
   <link rel="modulepreload" crossorigin href="/assets/led-CPLhk0Lr.js">
-  <link rel="stylesheet" crossorigin href="/assets/main-BvwqilJ8.css">
+  <link rel="stylesheet" crossorigin href="/assets/main-BwX6uCIO.css">
 </head>
 <body>
   <canvas id="scene"></canvas>
+
+  <!-- Ikon (garis, sama dengan ikon menu di VR). Semua lokal, tanpa font/ikon dari internet. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-museum" viewBox="0 0 24 24"><path d="M2 10 7 6h10l5 4H2ZM8 6l2-3h4l2 3M5 11v8M10 11v8M14 11v8M19 11v8M3 20h18M2 22h20" /></symbol>
+    <symbol id="i-tonton" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2.5" /><path d="M10 8l5.5 3-5.5 3Z" class="isi" /><path d="M8 21h8" /></symbol>
+    <symbol id="i-belajar" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2.2" class="isi" /><path d="M12 7v7M12 9 7 6 5 2.5M12 9l5 2 3-1.5M12 14l-3.5 3.5.5 4.5M12 14l3.5 3.5.5 4.5" /></symbol>
+    <symbol id="i-vr" viewBox="0 0 24 24"><path d="M3 8.5C3 7.1 4.1 6 5.5 6h13C19.9 6 21 7.1 21 8.5v6c0 1.4-1.1 2.5-2.5 2.5h-3.2l-1.8-2.2a1.9 1.9 0 0 0-3 0L8.7 17H5.5C4.1 17 3 15.9 3 14.5Z" /><circle cx="8" cy="11.5" r="1.6" class="isi" /><circle cx="16" cy="11.5" r="1.6" class="isi" /></symbol>
+    <symbol id="i-layar" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2" /><path d="M8 21h8M12 17v4" /></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
+    <symbol id="i-kalibrasi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" /><circle cx="12" cy="7.5" r="1.6" class="isi" /><path d="M12 10v5M9 11h6M12 15l-1.5 3.5M12 15l1.5 3.5" /></symbol>
+    <symbol id="i-keluar" viewBox="0 0 24 24"><path d="M10 6 4 12l6 6M4 12h16" /></symbol>
+    <symbol id="i-cek" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7" /></symbol>
+  </svg>
 
   <main class="card">
     <header class="brand">
       <div class="logo" aria-hidden="true"></div>
       <div>
         <h1>Nara Motion</h1>
-        <p class="sub">Menari tari tradisional di dunia VR, dengan gerakan seluruh tubuh Anda.</p>
-        <p class="sub">Setelah masuk, Anda berdiri di aula dengan menu terbuka: pilih Menari Bebas, Game Tari, Rekam Gerakan, atau Jelajah Pameran.</p>
+        <p class="tagline">Balai Tari Nusantara</p>
       </div>
     </header>
-    <hr class="ornamen" />
+    <p class="intro">Museum tari virtual. Berkeliling aula, saksikan penari, lalu belajar menari dengan gerakan seluruh tubuh Anda.</p>
 
-    <section aria-labelledby="judulSiap">
-      <h2 id="judulSiap" class="kecil">Kesiapan</h2>
-      <ul class="siap">
+    <section aria-labelledby="judulMulai">
+      <h2 id="judulMulai" class="kecil">Mulai dari</h2>
+      <div class="mode-daftar" role="group" aria-labelledby="judulMulai">
+        <button class="mode" data-mulai="museum" aria-pressed="false">
+          <svg class="mode-ikon"><use href="#i-museum" /></svg>
+          <span class="mode-teks">
+            <b>Jelajah Museum</b>
+            <span>Berjalan keliling aula. Tunjuk benda pameran untuk membaca kisahnya.</span>
+          </span>
+          <svg class="mode-cek" aria-hidden="true"><use href="#i-cek" /></svg>
+        </button>
+        <button class="mode" data-mulai="tonton" aria-pressed="false">
+          <svg class="mode-ikon"><use href="#i-tonton" /></svg>
+          <span class="mode-teks">
+            <b>Tonton Tari</b>
+            <span>Penari tampil di panggung depan Anda, diiringi musik aslinya.</span>
+          </span>
+          <svg class="mode-cek" aria-hidden="true"><use href="#i-cek" /></svg>
+        </button>
+        <button class="mode" data-mulai="belajar" aria-pressed="false">
+          <svg class="mode-ikon"><use href="#i-belajar" /></svg>
+          <span class="mode-teks">
+            <b>Belajar Tari</b>
+            <span>Lihat contoh, lalu tirukan guru. Gerak Anda dinilai langsung.</span>
+          </span>
+          <svg class="mode-cek" aria-hidden="true"><use href="#i-cek" /></svg>
+        </button>
+      </div>
+      <button class="mode-utama" data-mulai="utama" aria-pressed="false">Atau buka menu utama saat masuk VR</button>
+    </section>
+
+    <section class="masuk">
+      <button id="enter" class="primary big" disabled>
+        <svg class="ikon-vr" aria-hidden="true"><use href="#i-vr" /></svg>
+        <span>Masuk VR<small>Mulai di: <span id="mulaiNama">Menu utama</span></small></span>
+      </button>
+      <button id="layar" class="layar-btn">
+        <svg aria-hidden="true"><use href="#i-layar" /></svg>
+        <span>Mulai tanpa headset<small>Pakai mouse &amp; keyboard di layar ini</small></span>
+      </button>
+      <p id="status" class="status" aria-live="polite"></p>
+      <ul class="siap" aria-label="Kesiapan">
         <li id="conn" data-state="connecting">Menyambungkan ke tracker…</li>
         <li id="cekPenari" data-state="connecting">Memuat penari…</li>
         <li id="cekVR" data-state="connecting">Memeriksa dukungan VR…</li>
       </ul>
     </section>
 
-    <button id="enter" class="primary big" disabled>
-      <span class="ikon-vr" aria-hidden="true"></span> Masuk VR
-    </button>
-    <p id="status" class="status" aria-live="polite"></p>
-
     <section aria-labelledby="judulPenari">
-      <h2 id="judulPenari" class="kecil">Pilih penari</h2>
+      <h2 id="judulPenari" class="kecil">Penari Anda</h2>
       <div class="pilih-penari">
-        <button data-avatar="perempuan"><span class="sil sil-p" aria-hidden="true"></span><b>Perempuan</b></button>
-        <button data-avatar="laki-laki"><span class="sil sil-l" aria-hidden="true"></span><b>Laki-laki</b></button>
+        <button data-avatar="perempuan"><span class="sil sil-p" aria-hidden="true"></span><b>Putri</b></button>
+        <button data-avatar="laki-laki"><span class="sil sil-l" aria-hidden="true"></span><b>Putra</b></button>
       </div>
     </section>
 
-    <section aria-labelledby="judulKontrol">
-      <h2 id="judulKontrol" class="kecil">Di dalam VR</h2>
+
+    <details>
+      <summary>Tombol di dalam VR</summary>
       <dl class="kontrol">
         <dt><span class="tbl">B</span><span class="tbl">Y</span></dt><dd>Buka / tutup menu</dd>
-        <dt><span class="tbl lebar">Pelatuk</span></dt><dd>Pilih di menu · kalibrasi saat menari</dd>
-        <dt><span class="tbl">A</span><span class="tbl">X</span></dt><dd>Aksi cepat: hentikan tarian atau rekaman · main lagi</dd>
+        <dt><span class="tbl lebar">Pelatuk</span></dt><dd>Pilih di menu · pindah tempat di museum · kalibrasi saat menari</dd>
+        <dt><span class="tbl">A</span><span class="tbl">X</span></dt><dd>Aksi cepat: jeda tontonan · hentikan tarian atau rekaman · main lagi</dd>
         <dt><span class="tbl lebar">Grip</span></dt><dd>Cermin nyala / mati</dd>
       </dl>
-    </section>
+    </details>
 
     <details>
       <summary>Cara kalibrasi</summary>
@@ -74,13 +122,6 @@
       <summary>Pengaturan lanjutan</summary>
       <div class="set">
         <div class="row">
-          <span class="label">Mulai di</span>
-          <div class="seg">
-            <button data-mode="menari">Menari</button>
-            <button data-mode="jelajah">Jelajah Pameran</button>
-          </div>
-        </div>
-        <div class="row">
           <span class="label" id="tariJudul">Tari</span>
           <span id="bagian" class="seg"></span>
         </div>
@@ -93,13 +134,29 @@
     </details>
 
     <nav aria-label="Halaman operator">
-      <span>Untuk operator:</span>
+      <span>Operator:</span>
       <a href="/operator">Operator</a>
       <a href="/spectator">Penonton</a>
+      <a href="/tonton">Tonton Tari</a>
       <a href="/rekam">Rekam</a>
       <a href="/debug">Debug</a>
     </nav>
   </main>
+
+  <!-- Mode layar (tanpa headset): bilah kontrol di bawah layar -->
+  <div id="layarBar" class="layar-bar" hidden>
+    <nav class="layar-tombol" aria-label="Kegiatan">
+      <button data-layar="menu" title="Buka / tutup menu (B)"><svg><use href="#i-menu" /></svg>Menu <kbd>B</kbd></button>
+      <span class="pisah"></span>
+      <button data-layar="museum"><svg><use href="#i-museum" /></svg>Jelajah Museum</button>
+      <button data-layar="tonton"><svg><use href="#i-tonton" /></svg>Tonton Tari</button>
+      <button data-layar="belajar"><svg><use href="#i-belajar" /></svg>Belajar Tari</button>
+      <span class="pisah"></span>
+      <button data-layar="kalibrasi" title="Kalibrasi tracker (K)"><svg><use href="#i-kalibrasi" /></svg>Kalibrasi</button>
+      <button data-layar="keluar" title="Kembali ke halaman depan"><svg><use href="#i-keluar" /></svg>Halaman depan</button>
+    </nav>
+    <p id="layarHint" class="layar-hint"></p>
+  </div>
 
 </body>
 </html>

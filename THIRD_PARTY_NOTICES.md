@@ -38,10 +38,24 @@ ketiga berikut. Lisensi asli setiap komponen tetap berlaku. Teks lisensi lengkap
   (https://github.com/rsms/inter)
 - Dipakai sebagai: bentuk huruf yang sudah dikonversi menjadi mesh. File font tidak disertakan.
 
-## Rekaman gerak dan musik
+## Foto benda pameran aula (Wikimedia Commons)
 
-Rekaman gerak tari referensi dan musik pengiring **tidak** disertakan di paket ini (folder `rekaman/`
-dan `audio/` kosong). Rekaman referensi dibuat dari video pihak ketiga yang hak ciptanya tetap milik
+Dipotong lalu dipanggang menjadi tekstur di `app/web/aula/aula.glb`. Sesuai ShareAlike, tekstur
+kain/gunungan di dalam `aula.glb` dirilis dengan lisensi yang sama.
+
+- **Batik Mega Mendung**: "Batik Mega Mendung.jpg" oleh **Gunarta**,
+  https://commons.wikimedia.org/wiki/File:Batik_Mega_Mendung.jpg. Lisensi **CC BY-SA 4.0**
+  (https://creativecommons.org/licenses/by-sa/4.0/). Perubahan: dipotong 1:2 di tengah, diubah ke 1024×2048.
+- **Gunungan**: "COLLECTIE TROPENMUSEUM Wajangfiguur pauzeteken TMnr 20026699.jpg", foto **Boy Lawson**,
+  Collectie Wereldmuseum (v/h Tropenmuseum), part of the National Museum of World Cultures,
+  https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangfiguur_pauzeteken_TMnr_20026699.jpg.
+  Lisensi **CC BY-SA 3.0** (https://creativecommons.org/licenses/by-sa/3.0/). Perubahan: dipotong ke
+  bentuk gunungan (tanpa panel/lemari), diubah ke 1024×1024; siluet mesh mengikuti bentuk di foto.
+
+## Rekaman gerak, musik, dan video
+
+Rekaman gerak tari referensi, musik pengiring, dan video tari **tidak** disertakan di paket ini
+(folder `rekaman/` dan `audio/` kosong). Rekaman referensi dibuat dari video pihak ketiga yang hak ciptanya tetap milik
 pemiliknya.
 
 ## Paket npm yang di-bundle di `app/`

@@ -1,7 +1,7 @@
 # Nara Motion
 
-Game VR tari berbasis web. Pemain memakai Meta Quest dan tracker di tubuh; avatarnya ikut bergerak
-dan bisa menari bersama "guru" virtual. Laptop menjadi pusatnya: menyalakan WiFi untuk tracker dan
+Game VR tari berbasis web. Pemain memakai Meta Quest dan tracker di tubuh; avatarnya ikut bergerak,
+bisa menonton dan belajar tari Nusantara bersama "guru" virtual, dan menjelajah museum budaya. Laptop menjadi pusatnya: menyalakan WiFi untuk tracker dan
 Quest, menjalankan aplikasi, dan menampilkan tampilan penonton ke proyektor.
 
 Semua berjalan **tanpa internet**. Internet hanya dibutuhkan sekali, saat memasang Node.js dan Java.
@@ -80,8 +80,9 @@ bisa tersambung.
 6. **Pemain** memakai Quest, menekan **Masuk VR**, berdiri tegak dengan tangan lurus di samping,
    lalu **kalibrasi** (pelatuk controller, atau tombol *Kalibrasi* di halaman operator).
 
-Di dalam VR, tombol **B** atau **Y** membuka menu: Menari Bebas, Menari bersama Guru, Jelajah
-Pameran, dan Kalibrasi.
+Di dalam VR, tombol **B** atau **Y** membuka menu: Jelajah Museum, Tonton Tari, Belajar Tari,
+Menari Bebas, Rekam Gerakan, Kalibrasi, dan Pengaturan. Tarian yang tersedia: Pendet, Piring, Saman,
+Remo, dan Gambyong.
 
 ## 4. Mematikan
 
@@ -115,8 +116,10 @@ dari tim Nara Motion ke:
 - `rekaman/` untuk file gerak (`.json`)
 - `audio/` untuk musik (`.ogg`/`.mp3`)
 
-Tanpa file tersebut aplikasi tetap berjalan. Hanya mode *Menari bersama Guru* yang menampilkan pesan
-"Rekaman … tidak ditemukan". Lihat `BACA-SAYA.txt` di masing-masing folder.
+Tanpa file tersebut aplikasi tetap berjalan. Hanya *Tonton Tari* dan *Belajar Tari* yang menampilkan
+pesan "Rekaman … tidak ditemukan". Daftar nama file ada di `BACA-SAYA.txt` di masing-masing folder.
+
+Rekaman dari menu *Rekam Gerakan* juga tersimpan di `rekaman/`.
 
 ## 7. Kalau ada masalah
 

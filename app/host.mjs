@@ -39306,6 +39306,7 @@ function periksaRekaman(r) {
   if (!Array.isArray(x.tulang) || !x.tulang.every((t) => typeof t === "string")) return "Daftar tulang tidak valid";
   if (typeof x.fps !== "number" || !(x.fps > 0 && x.fps <= 240)) return "fps tidak valid";
   if (typeof x.durasi !== "number" || !(x.durasi >= 0)) return "Durasi tidak valid";
+  if (x.sikapJari !== void 0 && !["njimpit", "ngrayung", "mekar", "rapat", "piring"].includes(x.sikapJari)) return "Sikap jari tidak valid";
   if (!Array.isArray(x.frames) || x.frames.length === 0) return "Tidak ada frame";
   const n = x.tulang.length;
   let prevT = -Infinity;
@@ -39321,6 +39322,18 @@ function periksaRekaman(r) {
     if (f.j !== void 0) {
       const ok = (v) => v === null || Array.isArray(v) && v.length === 5 && v.every((x2) => typeof x2 === "number" && x2 >= 0 && x2 <= 1);
       if (!Array.isArray(f.j) || f.j.length !== 2 || !f.j.every(ok)) return `Frame ${i}: sikap jari tidak valid`;
+    }
+    if (f.m !== void 0 && f.m !== null) {
+      if (!Array.isArray(f.m) || f.m.length !== 2 || !f.m.every((x2) => typeof x2 === "number" && Math.abs(x2) <= 90))
+        return `Frame ${i}: lirikan mata tidak valid`;
+    }
+    if (f.p !== void 0) {
+      if (!Array.isArray(f.p) || f.p.length !== 2 || !f.p.every((x2) => typeof x2 === "number" && Math.abs(x2) <= 50))
+        return `Frame ${i}: posisi tidak valid`;
+    }
+    if (f.jt !== void 0) {
+      const ok = (v) => v === null || Array.isArray(v) && v.length === 12 && v.every((x2) => typeof x2 === "number" && Math.abs(x2) <= 180);
+      if (!Array.isArray(f.jt) || f.jt.length !== 2 || !f.jt.every(ok)) return `Frame ${i}: tekuk jari tidak valid`;
     }
     for (const q of f.q) {
       if (q === null) continue;
@@ -39489,6 +39502,8 @@ var MIME = {
   ".wasm": "application/wasm",
   ".mp3": "audio/mpeg",
   ".ogg": "audio/ogg",
+  ".mp4": "video/mp4",
+  ".webm": "video/webm",
   ".wav": "audio/wav",
   ".opus": "audio/ogg",
   ".woff2": "font/woff2",

@@ -1,0 +1,136 @@
+{
+  "_catatan": "Benda pameran di aula untuk mode Jelajah Museum. Teks ditulis ringkas sebagai DRAF dan PERLU DIVERIFIKASI tim (narasumber/pustaka) sebelum dipakai di paper. Koordinat memakai sumbu three.js (meter, y ke atas, pusat aula = 0,0; pemain mulai menghadap −Z/pintu) dan harus cocok dengan letak benda di scripts/blender/build_hall.py (Blender (x, y) = three (x, −y)). `pos` + `ukuran` = kotak sasaran tunjuk, `penanda` = letak lencana info, `lihat` = titik berdiri (x, z) saat dipilih dari menu Pindah ke.",
+  "koleksi": [
+    {
+      "id": "gong",
+      "nama": "Gong Ageng",
+      "jenis": "Gamelan Jawa",
+      "pos": [7.45, 1.15, 1.6],
+      "ukuran": [0.6, 2.3, 2.0],
+      "penanda": [7.15, 1.75, 2.95],
+      "lihat": [5.8, 1.6],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Gong terbesar dalam perangkat gamelan Jawa, ditempa dari perunggu dan digantung pada rancakan kayu berukir. Suaranya rendah dan bergaung panjang." },
+        { "judul": "Peran", "isi": "Gong ageng menandai akhir satu putaran lagu (gongan). Pukulannya menjadi titik tenang tempat seluruh gamelan, dan juga gerak penari, bertemu kembali." },
+        { "judul": "Dalam tari", "isi": "Banyak ragam gerak tari Jawa disusun mengikuti putaran gongan, sehingga penari mendengarkan gong untuk mengetahui kapan satu rangkaian gerak berakhir." },
+        { "judul": "Makna", "isi": "Gong ageng dipandang sebagai instrumen paling dihormati dalam gamelan. Sebelum pertunjukan, gong kerap diberi sesaji sebagai tanda hormat." }
+      ]
+    },
+    {
+      "id": "gunungan",
+      "nama": "Gunungan",
+      "jenis": "Wayang Kulit",
+      "pos": [7.6, 1.4, -1.6],
+      "ukuran": [0.5, 2.0, 1.4],
+      "penanda": [7.15, 1.75, -2.75],
+      "lihat": [5.8, -1.6],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Gunungan, atau kayon, adalah tokoh wayang kulit berbentuk gunung atau daun. Di dalamnya terukir pohon hayat, hewan hutan, dan gapura." },
+        { "judul": "Peran", "isi": "Dalang menancapkan gunungan di tengah layar saat pertunjukan dibuka dan ditutup, serta menggerakkannya sebagai tanda pergantian adegan, angin, api, atau gunung." },
+        { "judul": "Makna", "isi": "Gunungan melambangkan alam semesta dan perjalanan hidup manusia. Bentuknya yang meruncing ke atas menggambarkan hubungan manusia dengan Sang Pencipta." },
+        { "judul": "Warisan", "isi": "Wayang kulit diakui UNESCO pada tahun 2003 sebagai Mahakarya Warisan Budaya Lisan dan Takbenda Kemanusiaan." }
+      ]
+    },
+    {
+      "id": "kendang",
+      "nama": "Kendang",
+      "jenis": "Pengatur irama tari",
+      "pos": [-7.6, 0.65, -1.6],
+      "ukuran": [0.6, 1.3, 1.0],
+      "penanda": [-7.35, 1.6, -1.6],
+      "lihat": [-5.8, -1.6],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Gendang dari batang kayu yang dilubangi, dengan kulit hewan direntangkan di kedua sisinya. Ditabuh dengan telapak dan jari tangan." },
+        { "judul": "Peran", "isi": "Pengendang memimpin gamelan: mengatur cepat-lambatnya tempo, memberi tanda mulai, peralihan, dan berhenti." },
+        { "judul": "Dalam tari", "isi": "Kendang berbicara dengan penari. Pukulannya menegaskan gerak seperti hentakan kaki, lirikan, atau sentakan bahu, terutama pada tari Jaipong dan Remo." },
+        { "judul": "Jenis", "isi": "Dalam gamelan Jawa dikenal kendang ageng (besar), kendang ciblon (sedang, untuk iringan tari yang lincah), dan ketipung (kecil)." }
+      ]
+    },
+    {
+      "id": "topeng",
+      "nama": "Topeng Panji",
+      "jenis": "Tari Topeng Cirebon",
+      "pos": [-7.6, 1.0, 1.6],
+      "ukuran": [0.6, 2.0, 0.7],
+      "penanda": [-7.3, 1.6, 2.35],
+      "lihat": [-5.8, 1.6],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Topeng berwajah putih bersih dengan mata sipit dan senyum tipis. Panji adalah topeng pertama dari lima topeng utama Tari Topeng Cirebon." },
+        { "judul": "Lima topeng", "isi": "Panca Wanda Topeng Cirebon: Panji, Samba (Pamindo), Rumyang, Tumenggung (Patih), dan Kelana. Wataknya bergerak dari yang paling halus ke yang paling gagah." },
+        { "judul": "Makna", "isi": "Panji menggambarkan manusia yang baru lahir: suci, tenang, dan belum tersentuh nafsu. Karena itu gerak tarinya sangat halus dan nyaris diam." },
+        { "judul": "Cara memakai", "isi": "Penari topeng Cirebon menahan topeng dengan menggigit pegangan kecil di bagian dalamnya, sehingga tangan tetap bebas menari." }
+      ]
+    },
+    {
+      "id": "batik-parang",
+      "nama": "Batik Parang",
+      "jenis": "Yogyakarta & Surakarta",
+      "pos": [-4.8, 2.05, 8.35],
+      "ukuran": [1.3, 2.3, 0.2],
+      "penanda": [-5.75, 1.7, 8.05],
+      "lihat": [-4.8, 6.9],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Motif garis miring bersambung berbentuk huruf S yang saling menjalin, seperti ombak yang tak pernah putus." },
+        { "judul": "Makna", "isi": "Parang melambangkan semangat yang tidak pernah padam dan perjuangan yang berkesinambungan." },
+        { "judul": "Sejarah", "isi": "Di keraton Yogyakarta dan Surakarta, beberapa motif parang termasuk motif larangan: hanya boleh dikenakan raja dan keluarganya." },
+        { "judul": "Warisan", "isi": "Batik Indonesia diakui UNESCO pada 2 Oktober 2009. Tanggal itu kini diperingati sebagai Hari Batik Nasional." }
+      ]
+    },
+    {
+      "id": "batik-kawung",
+      "nama": "Batik Kawung",
+      "jenis": "Yogyakarta & Surakarta",
+      "pos": [4.8, 2.05, 8.35],
+      "ukuran": [1.3, 2.3, 0.2],
+      "penanda": [5.75, 1.7, 8.05],
+      "lihat": [4.8, 6.9],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Motif empat bulatan lonjong yang tersusun simetris mengelilingi satu titik, menyerupai irisan buah aren (kolang-kaling)." },
+        { "judul": "Makna", "isi": "Kawung melambangkan kesucian, keadilan, dan harapan agar pemakainya berguna bagi sesama, seperti pohon aren yang seluruh bagiannya bermanfaat." },
+        { "judul": "Sejarah", "isi": "Kawung termasuk motif batik tertua di Jawa. Pola serupa konon sudah tampak pada ukiran dan arca candi." }
+      ]
+    },
+    {
+      "id": "batik-truntum",
+      "nama": "Batik Truntum",
+      "jenis": "Surakarta",
+      "pos": [4.8, 2.05, -8.35],
+      "ukuran": [1.3, 2.3, 0.2],
+      "penanda": [5.75, 1.7, -8.05],
+      "lihat": [4.8, -6.9],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Motif bunga-bunga kecil seperti taburan bintang di langit malam." },
+        { "judul": "Kisah", "isi": "Menurut cerita, motif ini diciptakan Kanjeng Ratu Kencana, permaisuri Sunan Pakubuwana III, saat ia merasa dilupakan. Ketekunannya membatik membuat cinta raja bersemi kembali." },
+        { "judul": "Makna", "isi": "Truntum berasal dari kata 'tumaruntum', tumbuh kembali. Batik ini lazim dipakai orang tua pengantin sebagai doa agar cinta kedua mempelai terus bersemi." }
+      ]
+    },
+    {
+      "id": "batik-mega-mendung",
+      "nama": "Batik Mega Mendung",
+      "jenis": "Cirebon",
+      "pos": [-4.8, 2.05, -8.35],
+      "ukuran": [1.3, 2.3, 0.2],
+      "penanda": [-5.75, 1.7, -8.05],
+      "lihat": [-4.8, -6.9],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Motif awan berarak dengan garis lengkung berlapis dan gradasi warna, biasanya biru. Ciri khas batik pesisir Cirebon, terutama dari Trusmi." },
+        { "judul": "Makna", "isi": "Awan mendung membawa hujan yang menyejukkan. Motif ini melambangkan kesabaran dan hati yang tetap teduh dalam keadaan apa pun." },
+        { "judul": "Sejarah", "isi": "Bentuk awannya memperlihatkan pengaruh seni Tiongkok yang masuk lewat pelabuhan Cirebon, yang dalam cerita rakyat dikaitkan dengan pernikahan Sunan Gunung Jati dan Putri Ong Tien." }
+      ]
+    },
+    {
+      "id": "gebyok",
+      "nama": "Gebyok",
+      "jenis": "Ukiran kayu Jawa",
+      "pos": [0, 1.7, 8.3],
+      "ukuran": [6.0, 3.4, 0.3],
+      "penanda": [0, 0.95, 8.0],
+      "lihat": [0, 6.3],
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Dinding sekat dari kayu jati berukir yang membatasi ruang depan dan ruang dalam rumah tradisional Jawa." },
+        { "judul": "Ukiran", "isi": "Motifnya umumnya sulur dan bunga, sering diberi sentuhan prada emas. Gebyok dari daerah Kudus dan Jepara terkenal karena ukirannya yang rumit." },
+        { "judul": "Di aula ini", "isi": "Gebyok menjadi latar panggung Balai Tari, seperti pendopo yang dipakai untuk menggelar tari dan gamelan." }
+      ]
+    }
+  ]
+}

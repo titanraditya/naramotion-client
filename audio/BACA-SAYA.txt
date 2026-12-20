@@ -1,7 +1,7 @@
-Folder musik pengiring (mis. .ogg / .mp3).
+Folder musik pengiring (.ogg / .mp3).
 
 Nama file harus sama dengan yang tercantum di rekaman (bagian "audio" di file .json rekaman),
-contoh: remo-cakra-lintang-video.ogg
+contoh: tari-pendet-cam.ogg, remo-cakra-lintang-video.ogg
 
-Musik tidak disertakan di paket ini (hak cipta pemiliknya). Tanpa file musik, tarian bersama
-guru tetap berjalan tanpa suara.
+Musik tidak disertakan di paket ini (hak cipta pemiliknya). Tanpa file musik, tarian tetap
+berjalan tanpa suara.

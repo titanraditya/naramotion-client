@@ -19584,8 +19584,16 @@ function fail(msg) {
   console.error(msg);
   process.exit(2);
 }
+function mountName(q) {
+  if (!q) return "-";
+  const yaw = (y, w) => 2 * Math.atan2(y, w) * 180 / Math.PI;
+  const diff = (a, b) => Math.abs(((a - b) % 360 + 540) % 360 - 180);
+  const deg = yaw(q.y, q.w);
+  const hit = Object.entries(MOUNTING_PRESETS).find(([, p]) => diff(yaw(p[1], p[3]), deg) < 3);
+  return hit ? hit[0] : `${deg.toFixed(0)}\xB0`;
+}
 function printList(devices) {
-  console.log("  ID     nama                       body_part          status        bat%");
+  console.log("  ID     nama                       body_part          status        bat%  orientasi");
   let n = 0;
   for (const d of devices) {
     for (const t of d.trackers) {
@@ -19593,7 +19601,7 @@ function printList(devices) {
       n++;
       const name = fbString(t.info?.customName) || fbString(t.info?.displayName) || fbString(d.hardwareInfo?.displayName) || "-";
       console.log(
-        `  ${`${d.id?.id}.${t.trackerId?.trackerNum ?? 0}`.padEnd(6)} ${name.slice(0, 26).padEnd(26)} ${bodyPartName(t.info?.bodyPart ?? 0 /* NONE */).padEnd(18)} ${(TrackerStatus[t.status] ?? "?").padEnd(13)} ${d.hardwareStatus?.batteryPctEstimate ?? "-"}`
+        `  ${`${d.id?.id}.${t.trackerId?.trackerNum ?? 0}`.padEnd(6)} ${name.slice(0, 26).padEnd(26)} ${bodyPartName(t.info?.bodyPart ?? 0 /* NONE */).padEnd(18)} ${(TrackerStatus[t.status] ?? "?").padEnd(13)} ${String(d.hardwareStatus?.batteryPctEstimate ?? "-").padEnd(5)} ${mountName(t.info?.mountingOrientation)}`
       );
     }
   }
@@ -19635,8 +19643,14 @@ ws.on("message", (data, isBinary) => {
         continue;
       }
       ws.send(buildAssignTracker(a.dev, a.trk, a.part, a.mount, trk.info?.allowDriftCompensation ?? false));
-      console.log(`\u2192 ${a.dev}.${a.trk} = ${bodyPartName(a.part)}${a.mount ? " (orientasi diubah)" : ""}`);
+      console.log(
+        `\u2192 ${a.dev}.${a.trk} = ${bodyPartName(a.part)}` + (a.mount ? " (orientasi diubah)" : ` (orientasi tetap: ${mountName(trk.info?.mountingOrientation)})`)
+      );
     }
+    if (assigns.some((a) => !a.mount))
+      console.log(
+        "\nOrientasi pemasangan tidak diubah. Kalau condong ke depan terbaca ke samping (atau sebaliknya),\norientasinya salah. Ukur & perbaiki otomatis:  npm run diag -- --uji <BODY_PART> --terapkan"
+      );
     phase = "verify";
     setTimeout(() => {
       assigns.length = 0;

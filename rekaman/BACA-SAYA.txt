@@ -1,11 +1,15 @@
 Folder rekaman gerak tari (file .json).
 
-Mode "Menari bersama Guru" membutuhkan file rekaman dengan nama tertentu:
+Tonton Tari dan Belajar Tari membutuhkan file rekaman dengan nama tertentu:
+  - tari-pendet-cam.json                 (Tari Pendet)
+  - tari-piring-cam.json                 (Tari Piring)
+  - tari-saman-cam.json                  (Tari Saman)
   - remo-cakra-lintang-video.json        (Tari Remo)
   - gambyong-pareanom-video-halus.json   (Tari Gambyong)
 
 File rekaman tidak disertakan di paket ini. Salin file yang Anda terima dari tim Nara Motion
-ke folder ini. Tanpa file tersebut, aplikasi tetap berjalan, hanya mode bersama guru yang
-menampilkan pesan "Rekaman ... tidak ditemukan".
+ke folder ini. Tanpa file tersebut, aplikasi tetap berjalan, hanya tari yang rekamannya
+tidak ada menampilkan pesan "Rekaman ... tidak ditemukan".
 
-Rekaman baru yang dibuat dari halaman /rekam juga tersimpan di sini.
+Rekaman baru yang dibuat dari menu Rekam Gerakan di VR atau dari halaman /rekam juga
+tersimpan di sini.

@@ -4,12 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nara Motion · Rekam gerakan</title>
-  <script type="module" crossorigin src="/assets/rekam-DEw6aJWj.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BDhR8E8e.js">
-  <link rel="modulepreload" crossorigin href="/assets/three.module-C1rwf_Kj.js">
-  <link rel="modulepreload" crossorigin href="/assets/rekaman-B_HHqWkj.js">
+  <script type="module" crossorigin src="/assets/rekam-CkeEZrDs.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BpYqflb0.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-DBvx8uBL.js">
+  <link rel="modulepreload" crossorigin href="/assets/rekaman-BV-yNMlt.js">
   <link rel="modulepreload" crossorigin href="/assets/led-CPLhk0Lr.js">
-  <link rel="modulepreload" crossorigin href="/assets/pose-relay-BISyMq_X.js">
+  <link rel="modulepreload" crossorigin href="/assets/pose-relay-FIV41DBx.js">
+  <link rel="modulepreload" crossorigin href="/assets/solarxr-client-oxI78udO.js">
   <link rel="stylesheet" crossorigin href="/assets/rekam-BhcwmDw0.css">
   <link rel="stylesheet" crossorigin href="/assets/debug-pm2gHda8.css">
 </head>
@@ -30,6 +31,20 @@
         </dl>
         <p class="muted small">Kalibrasi dulu di Quest (pelatuk) supaya arah tracker dan Quest sama.
           Tanpa Quest, kepala dan lengan diambil dari tracker.</p>
+      </section>
+
+      <section class="card">
+        <h2>Avatar</h2>
+        <label class="field">Penari
+          <select id="avatarSel">
+            <option value="perempuan">Perempuan</option>
+            <option value="laki-laki">Laki-laki</option>
+          </select>
+        </label>
+        <label class="field">Baju
+          <select id="kostumSel"></select>
+        </label>
+        <p id="avatarMsg" class="muted small" aria-live="polite"></p>
       </section>
 
       <section class="card">

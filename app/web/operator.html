@@ -4,12 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nara Motion — Operator</title>
-  <script type="module" crossorigin src="/assets/operator-DOO_Gcy8.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BDhR8E8e.js">
-  <link rel="modulepreload" crossorigin href="/assets/daftar-tracker-BiDraVXD.js">
-  <link rel="modulepreload" crossorigin href="/assets/pose-relay-BISyMq_X.js">
-  <link rel="modulepreload" crossorigin href="/assets/tari-S7vb7J7M.js">
-  <link rel="stylesheet" crossorigin href="/assets/operator-Ck3Nyipd.css">
+  <script type="module" crossorigin src="/assets/operator-DHUF7fhh.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-muat-ulang-BpYqflb0.js">
+  <link rel="modulepreload" crossorigin href="/assets/daftar-tracker-NwXhMCpv.js">
+  <link rel="modulepreload" crossorigin href="/assets/pose-relay-FIV41DBx.js">
+  <link rel="modulepreload" crossorigin href="/assets/solarxr-client-oxI78udO.js">
+  <link rel="modulepreload" crossorigin href="/assets/tari-Bo64qEXU.js">
+  <link rel="stylesheet" crossorigin href="/assets/operator-B4nGqBG2.css">
 </head>
 <body>
   <header class="atas">
@@ -54,18 +55,41 @@
         </div>
 
         <div class="grup">
-          <span class="label">Game Tari</span>
-          <div id="daftarTari" class="daftar-tari"></div>
+          <span class="label">Jelajah Museum</span>
           <div class="aksi">
-            <button data-cmd="hentikan" class="bahaya">Hentikan tarian / rekaman</button>
+            <button data-cmd="mode:jelajah">Mulai jelajah</button>
+            <button data-cmd="menu=tengah">Ke tengah aula</button>
+            <button data-cmd="menu=h:museum">Buka menu museum di Quest</button>
           </div>
+          <div class="sub-label">Pindahkan pemain ke depan benda pameran (kartu info terbuka):</div>
+          <div id="daftarKoleksi" class="chip"></div>
         </div>
 
         <div class="grup">
-          <span class="label">Kegiatan</span>
-          <div class="seg">
+          <span class="label">Tonton Tari</span>
+          <div id="daftarTonton" class="chip"></div>
+          <div class="aksi kontrol-tonton">
+            <button data-cmd="menu=tonton:mundur" title="Mundur 10 detik">&laquo; 10 dtk</button>
+            <button data-cmd="menu=tonton:putarjeda" class="utama">Putar / jeda</button>
+            <button data-cmd="menu=tonton:ulang">Ulangi</button>
+            <button data-cmd="menu=tonton:maju" title="Maju 10 detik">10 dtk &raquo;</button>
+            <button data-cmd="menu=tonton:stop" class="bahaya">Berhenti</button>
+          </div>
+          <p id="tontonNow" class="mut sedang" hidden></p>
+        </div>
+
+        <div class="grup">
+          <span class="label">Belajar Tari <small>tirukan guru (dinilai) atau lihat contoh dulu</small></span>
+          <div id="daftarTari" class="daftar-tari"></div>
+        </div>
+
+        <div class="grup">
+          <span class="label">Lainnya</span>
+          <div class="aksi">
             <button data-cmd="mode:menari">Menari bebas</button>
-            <button data-cmd="mode:jelajah">Jelajah Pameran</button>
+            <button data-cmd="menu=h:rekam">Menu rekam</button>
+            <button data-cmd="menu=h:utama">Buka menu utama di Quest</button>
+            <button data-cmd="hentikan" class="bahaya">Hentikan semua kegiatan</button>
           </div>
         </div>
 
@@ -118,6 +142,17 @@
           <dt>Penari</dt><dd id="qAvatar">—</dd>
           <dt>Frame rate</dt><dd id="qFps">—</dd>
         </dl>
+      </section>
+
+      <section class="kartu">
+        <h2>Tanpa headset</h2>
+        <p class="mut">Jalankan aplikasi di laptop ini dengan mouse &amp; keyboard, misalnya saat Quest belum siap atau untuk pengunjung yang menunggu.</p>
+        <div class="tanpa-quest">
+          <a class="tombol" href="/?vr=1&amp;layar=1&amp;mulai=museum" target="_blank">Jelajah Museum</a>
+          <a class="tombol" href="/?vr=1&amp;layar=1&amp;mulai=tonton" target="_blank">Tonton Tari</a>
+          <a class="tombol" href="/?vr=1&amp;layar=1&amp;mulai=belajar" target="_blank">Belajar Tari</a>
+        </div>
+        <p class="mut kecil">Belajar Tari di layar memakai data tracker saja (tanpa kepala &amp; tangan Quest). Aplikasi di laptop tidak menerima perintah dari halaman ini.</p>
       </section>
 
       <section class="kartu">

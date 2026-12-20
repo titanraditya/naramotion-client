@@ -1,12 +1,14 @@
 {
-  "_catatan": "Isi stan mode Jelajah (/jelajah). Edit teks di sini lalu jalankan `npm run web:build`. Teks awal ditulis ringkas sebagai draf dan PERLU DIVERIFIKASI tim (narasumber/pustaka) sebelum dipakai di paper. `rekaman` = nama file rekaman gerak (tanpa .json) untuk penari peraga; kosongkan bila belum ada. `penari` = perempuan | laki-laki.",
+  "_catatan": "Info tari yang tampil di panggung saat tari ditonton (Tonton Tari) atau dipelajari (Belajar Tari) di aplikasi VR; dicocokkan lewat `id` (sama dengan id di web/src/lib/tari.ts). Edit teks di sini lalu jalankan `npm run web:build`. Teks ditulis ringkas sebagai DRAF dan PERLU DIVERIFIKASI tim (narasumber/pustaka) sebelum dipakai di paper. Kolom `rekaman`, `video`, `videoSumber` peninggalan stan museum lama (tidak dipakai lagi). `penari` = perempuan | laki-laki.",
   "tari": [
     {
       "id": "gambyong",
       "nama": "Tari Gambyong",
       "daerah": "Surakarta, Jawa Tengah",
       "penari": "perempuan",
-      "rekaman": "",
+      "rekaman": "gambyong-pareanom-video-halus",
+      "video": "gambyong.mp4",
+      "videoSumber": "Gambyong Pareanom, Mutiara Dini (YouTube)",
       "halaman": [
         { "judul": "Sekilas", "isi": "Tari putri yang luwes dan gemulai. Kini sering dipentaskan sebagai tari penyambutan tamu dalam acara resmi maupun hajatan." },
         { "judul": "Sejarah", "isi": "Berakar dari tari tlèdhèk, tari rakyat yang dibawakan penari perempuan. Di lingkungan Pura Mangkunegaran, Surakarta, tari ini ditata ulang menjadi bentuk yang lebih halus, salah satunya Gambyong Pareanom." },
@@ -76,13 +78,54 @@
       "nama": "Tari Remo",
       "daerah": "Jawa Timur",
       "penari": "laki-laki",
-      "rekaman": "",
+      "rekaman": "remo-cakra-lintang-video",
+      "video": "remo.mp4",
+      "videoSumber": "Tari Remo Cakra Lintang, MGMP Seni Tari PPPK Petra (YouTube)",
       "halaman": [
         { "judul": "Sekilas", "isi": "Tari pembuka yang gagah dan tegas. Cirinya bunyi gelang lonceng di pergelangan kaki yang mengikuti hentakan kaki." },
         { "judul": "Sejarah", "isi": "Berasal dari Jombang dan berkembang di Surabaya serta daerah lain di Jawa Timur. Awalnya menjadi tari pembuka pertunjukan ludruk." },
         { "judul": "Makna", "isi": "Menggambarkan keberanian dan semangat seorang pangeran atau pemuda." },
         { "judul": "Busana", "isi": "Gaya Surabayan: ikat kepala, baju lengan panjang, celana sebatas lutut, kain batik, selendang di bahu, dan gongseng (gelang kaki berlonceng)." },
         { "judul": "Iringan", "isi": "Gamelan Jawa Timuran dengan irama jula-juli dan kendang yang tegas." }
+      ]
+    },
+    {
+      "id": "pendet",
+      "nama": "Tari Pendet",
+      "daerah": "Bali",
+      "penari": "perempuan",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari penyambutan dari Bali yang ceria dan lincah. Para penari membawa bokor berisi bunga, lalu menaburkannya kepada tamu." },
+        { "judul": "Sejarah", "isi": "Awalnya pendet adalah tari persembahan di pura untuk menyambut kehadiran para dewata. Pada pertengahan abad ke-20 seniman Bali, antara lain I Wayan Rindi, menatanya menjadi tari penyambutan." },
+        { "judul": "Makna", "isi": "Taburan bunga melambangkan ucapan selamat datang dan rasa syukur. Lirikan mata, gerak jari, dan senyum penari menyampaikan kegembiraan." },
+        { "judul": "Busana", "isi": "Kain bermotif prada emas, selendang yang dililit di badan, dan hiasan bunga di kepala. Bokor perak berisi bunga menjadi properti utama." },
+        { "judul": "Iringan", "isi": "Diiringi gamelan Bali, misalnya gong kebyar, dengan irama yang dinamis dan tempo yang sering berubah cepat." }
+      ]
+    },
+    {
+      "id": "piring",
+      "nama": "Tari Piring",
+      "daerah": "Sumatera Barat",
+      "penari": "laki-laki",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari Minangkabau yang lincah. Penari memegang piring di kedua telapak tangan dan mengayunkannya dengan cepat tanpa menjatuhkannya." },
+        { "judul": "Sejarah", "isi": "Tari ini berasal dari masyarakat Minangkabau dan sering dikaitkan dengan daerah Solok. Dahulu ditarikan sebagai ungkapan syukur atas hasil panen." },
+        { "judul": "Makna", "isi": "Kini tari piring menjadi hiburan dan tari penyambutan. Ketangkasan penari menjaga piring melambangkan kecermatan dan kerja keras." },
+        { "judul": "Gerak", "isi": "Jari bercincin diketukkan ke piring sehingga berdenting mengikuti irama. Pada pertunjukan tertentu penari bahkan menari di atas pecahan piring." },
+        { "judul": "Iringan", "isi": "Diiringi talempong (gong kecil Minangkabau) dan saluang (seruling bambu), kadang dengan gendang." }
+      ]
+    },
+    {
+      "id": "saman",
+      "nama": "Tari Saman",
+      "daerah": "Aceh",
+      "penari": "laki-laki",
+      "halaman": [
+        { "judul": "Sekilas", "isi": "Tari suku Gayo, Aceh, yang ditarikan berlutut dalam satu baris. Tepukan tangan, dada, dan paha serta gerak kepala dilakukan cepat dan serempak." },
+        { "judul": "Sejarah", "isi": "Menurut tradisi, tari ini berkembang bersama penyebaran Islam di tanah Gayo dan dikaitkan dengan nama Syekh Saman. Aslinya ditarikan oleh laki-laki." },
+        { "judul": "Iringan", "isi": "Saman tidak memakai alat musik. Iramanya berasal dari nyanyian syair para penari sendiri, dipimpin seorang syeh, ditambah bunyi tepukan." },
+        { "judul": "Makna", "isi": "Syairnya berisi nasihat, pesan agama, dan kebersamaan. Gerak yang serempak melambangkan persatuan dan kekompakan." },
+        { "judul": "Warisan", "isi": "Pada tahun 2011 UNESCO memasukkan Tari Saman ke daftar Warisan Budaya Takbenda yang memerlukan perlindungan mendesak." }
       ]
     }
   ]
