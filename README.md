@@ -84,6 +84,13 @@ Di dalam VR, tombol **B** atau **Y** membuka menu: Jelajah Museum, Tonton Tari, 
 Menari Bebas, Rekam Gerakan, Kalibrasi, dan Pengaturan. Tarian yang tersedia: Pendet, Piring, Saman,
 Remo, dan Gambyong.
 
+**Kamera proyektor.** Sudut kamera tampilan penonton bisa dipilih dari halaman operator (kartu
+*Tampilan penonton*) atau tombol **1–5** di jendela penonton: Depan, Samping, Serong, Berputar, dan
+**Mata pemain**. *Mata pemain* menampilkan apa yang dilihat pemain di headset: aula, cermin, menu VR
+beserta sinar controller, pesan di layar, Jelajah Museum, Tonton Tari, dan guru Belajar Tari. Tampilan
+ini digambar ulang oleh laptop dari posisi kepala pemain (bukan video), jadi Quest tidak terbebani.
+Bila Quest Browser masih membuka versi lama, muat ulang halamannya dulu.
+
 ## 4. Mematikan
 
 - **Windows:** klik dua kali **`Hentikan Nara Motion.cmd`**
