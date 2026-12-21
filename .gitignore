@@ -12,3 +12,8 @@ rekaman/*
 !rekaman/BACA-SAYA.txt
 audio/*
 !audio/BACA-SAYA.txt
+!rekaman/tari-pendet-cam.json
+!rekaman/tari-piring-cam.json
+!rekaman/tari-saman-cam.json
+!rekaman/remo-cakra-lintang-video.json
+!rekaman/gambyong-pareanom-video-halus.json

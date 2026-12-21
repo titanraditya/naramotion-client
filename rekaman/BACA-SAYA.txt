@@ -1,15 +1,15 @@
 Folder rekaman gerak tari (file .json).
 
-Tonton Tari dan Belajar Tari membutuhkan file rekaman dengan nama tertentu:
+Tonton Tari dan Belajar Tari memakai file rekaman berikut (sudah disertakan di paket ini):
   - tari-pendet-cam.json                 (Tari Pendet)
   - tari-piring-cam.json                 (Tari Piring)
   - tari-saman-cam.json                  (Tari Saman)
   - remo-cakra-lintang-video.json        (Tari Remo)
   - gambyong-pareanom-video-halus.json   (Tari Gambyong)
 
-File rekaman tidak disertakan di paket ini. Salin file yang Anda terima dari tim Nara Motion
-ke folder ini. Tanpa file tersebut, aplikasi tetap berjalan, hanya tari yang rekamannya
-tidak ada menampilkan pesan "Rekaman ... tidak ditemukan".
+Jangan mengganti nama atau menghapus file di atas. Kalau ada yang hilang, aplikasi tetap
+berjalan, hanya tari yang rekamannya tidak ada menampilkan pesan "Rekaman ... tidak ditemukan".
+File di atas ditimpa dengan versi terbaru setiap kali paket diperbarui.
 
 Rekaman baru yang dibuat dari menu Rekam Gerakan di VR atau dari halaman /rekam juga
 tersimpan di sini.
