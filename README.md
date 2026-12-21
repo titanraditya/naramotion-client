@@ -110,11 +110,9 @@ Pengaturan bagian tubuh tracker disimpan di laptop (`slimevr/vrconfig.yml`), jad
 
 ## 6. Rekaman tari dan musik
 
-Rekaman gerak guru (`.json`) untuk semua tari **sudah disertakan** di folder `rekaman/`.
-
-Musik pengiring **tidak** disertakan. Salin file musik (`.ogg`/`.mp3`) yang Anda terima dari tim
-Nara Motion ke `audio/`. Tanpa musik, tari tetap bisa ditonton dan dimainkan tanpa suara. Daftar
-nama file ada di `BACA-SAYA.txt` di masing-masing folder.
+Rekaman gerak guru (`.json`) dan musik pengiring (`.ogg`) untuk semua tari **sudah disertakan**
+di folder `rekaman/` dan `audio/`. Jangan mengganti nama file-nya. Daftar nama file ada di
+`BACA-SAYA.txt` di masing-masing folder.
 
 Rekaman dari menu *Rekam Gerakan* juga tersimpan di `rekaman/`.
 
